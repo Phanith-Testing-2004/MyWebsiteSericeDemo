@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - SimpleService</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Same CSS as in main file - would normally be in external CSS file */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', system-ui, sans-serif; }
+        :root { --primary: #4361ee; --secondary: #3a0ca3; --accent: #f72585; --light: #f8f9fa; --dark: #212529; --gray: #6c757d; }
+        body { line-height: 1.6; color: var(--dark); background-color: #fefefe; }
+        .container { width: 90%; max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        
+        header { background-color: white; box-shadow: 0 2px 15px rgba(0,0,0,0.1); position: fixed; width: 100%; top: 0; z-index: 1000; }
+        nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 0; }
+        .logo { font-size: 1.8rem; font-weight: 800; color: var(--primary); text-decoration: none; display: flex; align-items: center; gap: 10px; }
+        .logo i { color: var(--accent); }
+        .nav-links { display: flex; gap: 30px; }
+        .nav-links a { text-decoration: none; color: var(--dark); font-weight: 500; transition: color 0.3s; }
+        .nav-links a:hover { color: var(--primary); }
+        .cta-button { background-color: var(--primary); color: white; border: none; padding: 12px 28px; border-radius: 50px; font-weight: 600; cursor: pointer; transition: all 0.3s; text-decoration: none; display: inline-block; }
+        .cta-button:hover { background-color: var(--secondary); transform: translateY(-3px); box-shadow: 0 5px 15px rgba(67, 97, 238, 0.3); }
+        
+        .legal-page { padding: 160px 0 100px; max-width: 800px; margin: 0 auto; }
+        .legal-page h1 { font-size: 2.5rem; margin-bottom: 30px; color: var(--dark); }
+        .legal-page h2 { font-size: 1.8rem; margin: 40px 0 20px; color: var(--dark); }
+        .legal-page p { margin-bottom: 20px; color: var(--gray); }
+        .legal-page ul { margin-bottom: 20px; padding-left: 20px; }
+        .legal-page li { margin-bottom: 10px; color: var(--gray); }
+        .back-button { display: inline-block; margin-bottom: 40px; color: var(--primary); text-decoration: none; font-weight: 500; }
+        .back-button i { margin-right: 8px; }
+        
+        footer { background-color: var(--dark); color: white; padding: 70px 0 30px; margin-top: 100px; }
+        .footer-content { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 40px; margin-bottom: 50px; }
+        .footer-column h4 { font-size: 1.3rem; margin-bottom: 25px; color: white; }
+        .footer-links { list-style: none; }
+        .footer-links li { margin-bottom: 12px; }
+        .footer-links a { color: #adb5bd; text-decoration: none; transition: color 0.3s; }
+        .footer-links a:hover { color: white; }
+        .copyright { text-align: center; padding-top: 30px; border-top: 1px solid #495057; color: #adb5bd; font-size: 0.9rem; }
+        
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .mobile-menu-btn { display: block; background: none; border: none; font-size: 1.5rem; color: var(--dark); cursor: pointer; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="service.html" class="logo">
+                    <i class="fas fa-cube"></i>
+                    <span>SimpleService</span>
+                </a>
+                
+                <div class="nav-links">
+                    <a href="/service.html#features">Features</a>
+                    <a href="/service.html#demo">How It Works</a>
+                    <a href="/service.html#pricing">Pricing</a>
+                    <a href="terms.html">Terms</a>
+                    <a href="privacy.html">Privacy</a>
+                </div>
+                
+                <a href="service.html#signup" class="cta-button">Get Started</a>
+                
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="legal-page">
+        <div class="container">
+            <a href="service.html" class="back-button">
+                <i class="fas fa-arrow-left"></i> Back to Home
+            </a>
+            
+            <h1>Privacy Policy</h1>
+            <p><strong>Last Updated:</strong> October 15, 2023</p>
+            
+            <p>At SimpleService, we take your privacy seriously. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our service.</p>
+            
+            <h2>1. Information We Collect</h2>
+            <p>We collect several types of information from and about users of our Service:</p>
+            
+            <h3>Personal Data</h3>
+            <ul>
+                <li>Name and contact information (email address, phone number)</li>
+                <li>Account credentials (username, password)</li>
+                <li>Billing information (credit card details, billing address)</li>
+                <li>Profile information (job title, company, profile picture)</li>
+            </ul>
+            
+            <h3>Usage Data</h3>
+            <ul>
+                <li>IP address, browser type, and device information</li>
+                <li>Pages visited, time spent on pages, and navigation paths</li>
+                <li>Feature usage and interaction data</li>
+                <li>Error logs and performance data</li>
+            </ul>
+            
+            <h2>2. How We Use Your Information</h2>
+            <p>We use the information we collect for various purposes:</p>
+            <ul>
+                <li>To provide and maintain our Service</li>
+                <li>To notify you about changes to our Service</li>
+                <li>To allow you to participate in interactive features</li>
+                <li>To provide customer support</li>
+                <li>To gather analysis or valuable information to improve our Service</li>
+                <li>To monitor the usage of our Service</li>
+                <li>To detect, prevent and address technical issues</li>
+                <li>To provide you with news, special offers and general information</li>
+            </ul>
+            
+            <h2>3. Data Sharing and Disclosure</h2>
+            <p>We may share your information in the following situations:</p>
+            <ul>
+                <li><strong>With Service Providers:</strong> To monitor and analyze the use of our Service, for payment processing, or to contact you.</li>
+                <li><strong>For Business Transfers:</strong> In connection with any merger, sale of company assets, financing, or acquisition.</li>
+                <li><strong>With Your Consent:</strong> We may disclose your personal information for any other purpose with your consent.</li>
+                <li><strong>For Legal Reasons:</strong> To comply with a legal obligation, protect rights, or prevent wrongdoing.</li>
+            </ul>
+            
+            <h2>4. Data Security</h2>
+            <p>We use administrative, technical, and physical security measures to help protect your personal information. While we have taken reasonable steps to secure the personal information you provide to us, please be aware that despite our efforts, no security measures are perfect or impenetrable.</p>
+            
+            <h2>5. Your Data Protection Rights</h2>
+            <p>Depending on your location, you may have the following rights regarding your personal data:</p>
+            <ul>
+                <li>The right to access, update or delete your information</li>
+                <li>The right of rectification to correct inaccurate information</li>
+                <li>The right to object to processing of your personal data</li>
+                <li>The right of restriction to limit processing of your personal data</li>
+                <li>The right to data portability to receive your data in a structured format</li>
+                <li>The right to withdraw consent at any time</li>
+            </ul>
+            
+            <h2>6. Cookies and Tracking Technologies</h2>
+            <p>We use cookies and similar tracking technologies to track activity on our Service and hold certain information. You can instruct your browser to refuse all cookies or to indicate when a cookie is being sent.</p>
+            
+            <h2>7. Children's Privacy</h2>
+            <p>Our Service is not intended for anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13.</p>
+            
+            <h2>8. Changes to This Privacy Policy</h2>
+            <p>We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the "Last Updated" date.</p>
+            
+            <h2>9. Contact Us</h2>
+            <p>If you have any questions about this Privacy Policy, please contact us:</p>
+            <p><strong>Email:</strong> privacy@simpleservice.com<br>
+            <strong>Address:</strong> 1234 Tech Street, San Francisco, CA 94107<br>
+            <strong>Phone:</strong> (555) 123-4567</p>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>SimpleService</h4>
+                    <p style="color: #adb5bd; margin-bottom: 20px;">Simplifying complex workflows for teams worldwide since 2023.</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="terms.html">Terms of Service</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="#cookies">Cookie Policy</a></li>
+                        <li><a href="#gdpr">GDPR Compliance</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 SimpleService. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const navLinks = document.querySelector('.nav-links');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
+            if(navLinks.style.display === 'flex') {
+                navLinks.style.flexDirection = 'column';
+                navLinks.style.position = 'absolute';
+                navLinks.style.top = '100%';
+                navLinks.style.left = '0';
+                navLinks.style.width = '100%';
+                navLinks.style.backgroundColor = 'white';
+                navLinks.style.padding = '30px';
+                navLinks.style.boxShadow = '0 10px 20px rgba(0,0,0,0.1)';
+                navLinks.style.gap = '20px';
+            }
+        });
+    </script>
+</body>
+</html>
